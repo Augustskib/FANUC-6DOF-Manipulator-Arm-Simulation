@@ -2,7 +2,7 @@
 
 A MATLAB simulation of a FANUC LR Mate 200iD industrial arm drawing circles on the surface of a sphere with a pen tool. The robot is modeled with Denavit-Hartenberg parameters, every pose is solved with inverse kinematics and verified with forward kinematics, and a GUI lets a user pick any circle by latitude, longitude and radius while blocking circles the arm cannot physically draw.
 
-**Demo:** [Part 1 simulation video](media/Simulation.Video.mp4)
+**Demo:** [Part 1 simulation video]([media/Simulation.Video.mp4](https://www.youtube.com/watch?v=yQMmk0m5ZpE))
 
 <!-- Add Part 2 GIFs here, e.g. ![Circle on top of sphere](media/case_B.gif) -->
 
